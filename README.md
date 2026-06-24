@@ -1,4 +1,4 @@
-# Case law scraper
+# case-law-scraper
 
 Este es un scraper en TypeScript desarrollado para extraer jurisprudencia del sitio web oficial de Perú (`https://jurisprudencia.pj.gob.pe/...`). 
 
